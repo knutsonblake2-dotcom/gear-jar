@@ -3,6 +3,7 @@
 *{box-sizing:border-box}body{margin:0;background:#f8f5ec;color:#183f3b;font:17px "DM Sans",system-ui,sans-serif}header,main{max-width:1080px;margin:auto;padding:22px 5%}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #b9c9bd;font-weight:750}header strong{font-size:21px}button,select{font:inherit;border:1px solid #9bafa4;background:#fffdf7;color:inherit;border-radius:12px;padding:11px 15px;cursor:pointer}button:hover{filter:brightness(.95)}main{padding-top:36px}h1{font-size:clamp(42px,7vw,80px);margin:0;letter-spacing:-.065em}section{margin-top:22px;display:grid;grid-template-columns:1.35fr 1fr;border:1px solid #a9bcb0;border-radius:24px;overflow:hidden;background:#fffdf6}figure{margin:0;background-color:#dceee3;background-image:radial-gradient(#a6c6b5 1px,transparent 1px);background-size:16px 16px;display:grid;place-items:center;padding:18px}svg{width:100%;max-width:420px}article{padding:clamp(20px,4vw,46px);align-self:center}label{display:block;font-weight:700;margin-bottom:8px}select{width:100%}h2{font-size:42px;letter-spacing:-.05em;margin:32px 0 8px}progress{width:100%;height:12px;accent-color:#237767}p{line-height:1.5}#awards{display:flex;gap:8px}#awards button{background:#174e47;color:white;font-weight:bold;flex:1}button:disabled{opacity:.5;cursor:default}.quiet{background:transparent;border:0;text-decoration:underline;padding:12px 4px}footer{padding-top:15px;font-size:14px}#robot{transform-origin:150px 188px}@media(max-width:650px){section{grid-template-columns:1fr}figure svg{height:255px}main{padding-top:18px}h2{margin-top:16px}}@media(prefers-reduced-motion:reduce){#robot{animation:none}}
 #preview{margin-top:14px}details{margin-top:16px}summary{cursor:pointer}form{margin-top:12px}input{font:inherit;padding:8px;width:80px}svg{overflow:hidden}@media(prefers-reduced-motion:reduce){#robot{animation:none}}
 figure{overflow:hidden;padding-inline:0}figure>svg{display:block;max-width:none;height:auto;overflow:hidden}@media(max-width:650px){figure>svg{height:auto;width:100%;max-height:350px}}
+input.wide{width:100%;margin-bottom:10px}#ghForm p,#ghConflicts p{line-height:1.4}#ghConflicts button{padding:6px 10px}
 </style><header><strong>⚙ Innovation Lab</strong><button id="sound" aria-pressed="true">Sound on</button></header><main><h1>The Gear Jar</h1><section><figure><svg viewBox="20 0 390 365" role="img" aria-label="Class gear jar"><defs><linearGradient id="metal0" x2=".8" y2="1"><stop stop-color="#fff2c8"/><stop offset=".38" stop-color="#cc9745"/><stop offset=".55" stop-color="#fff2c8"/><stop offset="1" stop-color="#82612e"/></linearGradient><linearGradient id="metal1" x2=".8" y2="1"><stop stop-color="#e0eee8"/><stop offset=".38" stop-color="#849e98"/><stop offset=".55" stop-color="#e0eee8"/><stop offset="1" stop-color="#496663"/></linearGradient><linearGradient id="metal2" x2=".8" y2="1"><stop stop-color="#ffdfc7"/><stop offset=".38" stop-color="#c48764"/><stop offset=".55" stop-color="#ffdfc7"/><stop offset="1" stop-color="#875441"/></linearGradient><linearGradient id="metal3" x2=".8" y2="1"><stop stop-color="#e6edf1"/><stop offset=".38" stop-color="#96a6ae"/><stop offset=".55" stop-color="#e6edf1"/><stop offset="1" stop-color="#526673"/></linearGradient><linearGradient id="glass"><stop stop-color="#92b3ac"/><stop offset=".08" stop-color="#fff"/><stop offset=".18" stop-color="#dceae3"/><stop offset=".78" stop-color="#f5fbf6"/><stop offset="1" stop-color="#a2bdb5"/></linearGradient><g id="gear"><path id="teeth" stroke="#294541" stroke-width="1.6" stroke-linejoin="round"/><circle r="7" fill="#fcf4da" stroke="#294541" stroke-width="2"/></g></defs><ellipse cx="150" cy="341" rx="106" ry="9" fill="#a4c5b5"/><g id="rocker" style="transform-origin:150px 330px"><g id="vessel"><path d="M72 77 H228 V98 Q228 105 243 119 Q252 129 252 146 V304 Q252 333 225 333 H75 Q48 333 48 304 V146 Q48 129 57 119 Q72 105 72 98Z" fill="url(#glass)" fill-opacity=".77" stroke="#416c63" stroke-width="4"/><path d="M59 164v67" stroke="white" stroke-width="5" stroke-linecap="round"/></g><g id="pile"></g><g id="frontRim"><rect x="65" y="70" width="170" height="16" rx="8" fill="url(#metal1)" stroke="#416c63" stroke-width="4"/></g></g><g id="signal" opacity="0" fill="#ffc84c" stroke="#855923"><path id="spark" d="m0 -10 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z" transform="translate(115 42)"/><use href="#spark" x="36" y="-15"/><use href="#spark" x="70" y="2"/></g>
 <g transform="translate(181 145)"><g id="robot" style="display:none" stroke="#344541" stroke-width="2.8" stroke-linejoin="round">
 <path d="M147 81V59h11" fill="none"/><circle cx="160" cy="59" r="5" fill="#d76d51"/>
@@ -14,7 +15,7 @@ figure{overflow:hidden;padding-inline:0}figure>svg{display:block;max-width:none;
 <g id="rightLeg"><rect x="158" y="165" width="13" height="22" fill="#889894"/><path d="M157 182h18l8 4v6h-26Z"/></g></g>
 <g fill="#ffcf6c"><circle cx="134" cy="94" r="6"/><circle cx="165" cy="94" r="6"/></g>
 <path d="M134 109h32m-25-3v6m8-6v6m8-6v6M149 141h20m-20 6h20m-20 6h20" fill="none"/>
-<circle cx="135" cy="144" r="5" fill="#d77758"/><g fill="#c3a36f"><circle cx="104" cy="146" r="5"/><circle cx="197" cy="146" r="5"/></g></g></g><g id="praise" transform="translate(0 -8)" visibility="hidden"><path d="M277 150h105q7 0 7 7v23q0 7-7 7h-43l-10 12 1-12h-53q-7 0-7-7v-23q0-7 7-7Z" fill="#fffdf6" stroke="#344541" stroke-width="2"/><text x="330" y="174" text-anchor="middle" fill="#183f3b" font-size="17" font-weight="700">Good work!</text></g></svg></figure><article><label for="group">Class group</label><select id="group"></select><h2 id="count" aria-live="polite"></h2><progress id="bar" max="20" aria-label="Jar progress"></progress><p id="hint">Add gears to the jar.</p><div id="awards"><button>+1</button><button>+3</button><button>+5</button></div><button type="button" id="preview">▶ Preview celebration</button> <button class="quiet" id="undo">Undo last change</button><button id="reset" hidden>Start a new jar</button><details><summary>Jar settings</summary><form id="settings"><label for="target">Gears to fill this group’s jar</label><input id="target" type="number" min="1" max="100" required> <button>Save goal</button></form></details></article></section><footer><button class="quiet" id="copy">Copy group link</button> · <span id="status" role="status">Progress saves in this browser.</span></footer></main>
+<circle cx="135" cy="144" r="5" fill="#d77758"/><g fill="#c3a36f"><circle cx="104" cy="146" r="5"/><circle cx="197" cy="146" r="5"/></g></g></g><g id="praise" transform="translate(0 -8)" visibility="hidden"><path d="M277 150h105q7 0 7 7v23q0 7-7 7h-43l-10 12 1-12h-53q-7 0-7-7v-23q0-7 7-7Z" fill="#fffdf6" stroke="#344541" stroke-width="2"/><text x="330" y="174" text-anchor="middle" fill="#183f3b" font-size="17" font-weight="700">Good work!</text></g></svg></figure><article><label for="group">Class group</label><select id="group"></select><h2 id="count" aria-live="polite"></h2><progress id="bar" max="20" aria-label="Jar progress"></progress><p id="hint">Add gears to the jar.</p><div id="awards"><button>+1</button><button>+3</button><button>+5</button></div><button type="button" id="preview">▶ Preview celebration</button> <button class="quiet" id="undo">Undo last change</button><button id="reset" hidden>Start a new jar</button><details><summary>Jar settings</summary><form id="settings"><label for="target">Gears to fill this group’s jar</label><input id="target" type="number" min="1" max="100" required> <button>Save goal</button></form></details><details id="backup"><summary id="ghSummary">GitHub backup</summary><form id="ghForm"><p>Saves each group’s count and goal to a private GitHub repository after every change. The token stays on this laptop.</p><label for="ghRepo">Private repository</label><input id="ghRepo" class="wide" autocomplete="off" spellcheck="false" required><label for="ghToken">Access token</label><input id="ghToken" class="wide" type="password" autocomplete="off" spellcheck="false"> <button id="ghConnect">Connect</button> <button type="button" class="quiet" id="ghDisconnect" hidden>Disconnect</button></form><div id="ghConflicts"></div></details></article></section><footer><button class="quiet" id="copy">Copy group link</button> · <span id="status" role="status">Progress saves in this browser.</span> · <span id="sync" role="status"></span></footer></main>
 <script>
 const el=id=>document.getElementById(id),group=el('group'),groups=['KG · Dolphin','KG · Orca','KW · Dog','KW · Octopus',...Array.from({length:5},(_,i)=>[i+1+'W',i+1+'G']).flat()];
 const slug=name=>name.toLowerCase().replace(' · ','-');
@@ -161,4 +162,150 @@ el('settings').onsubmit=event=>{
 group.onchange=()=>{location.hash=group.value};onhashchange=load;load();
 for(const b of el('awards').children)b.onclick=()=>{previous=n;n=Math.min(goal,n+Number(b.textContent));persist();render(previous);if(on)try{audio??=new AudioContext();audio.resume();for(let i=0;i<n-previous;i++)ping(audio.currentTime+.49+i*.17,540+i*80)}catch{}};
 el('undo').onclick=()=>{n=previous;previous=null;persist();render()};el('reset').onclick=()=>{previous=n;n=0;persist();render()};el('copy').onclick=async()=>{let link=new URL(location.href);link.hash=group.value;try{await navigator.clipboard.writeText(link.href);el('status').textContent='Group link copied.'}catch{prompt('Copy this group link',link.href)}};
+
+// GitHub backup: mirrors every group's count and goal to progress.json in a private repository.
+const gh={file:'progress.json',timer:null,busy:false,again:false,checked:false,conflicts:[]};
+class GhError extends Error{constructor(kind){super(kind);this.kind=kind}}
+function ghState(){try{return JSON.parse(read('github'))||{}}catch{return {}}}
+function ghStore(state){save('github',JSON.stringify(state))}
+function connected(){const s=ghState();return !!(s.repo&&s.token)}
+function syncText(text){el('sync').textContent=text}
+function clock(){return new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})}
+function groupName(id){return groups.find(name=>slug(name)===id)||id}
+function validValue(v){return !!v&&Number.isInteger(v.count)&&Number.isInteger(v.goal)&&v.count>=0&&v.count<=100&&v.goal>0&&v.goal<=100}
+function same(a,b){return !!a&&!!b&&a.count===b.count&&a.goal===b.goal}
+function localValue(id){
+ try{const v=JSON.parse(read(id));if(Array.isArray(v)){const value={count:v[0],goal:v[2]};if(validValue(value))return value}}catch{}
+ return null;
+}
+function applyRemote(id,value){
+ save(id,JSON.stringify([value.count,null,value.goal]));
+ delete session[id];
+ if(group.value===id)load();
+}
+async function api(path,options={}){
+ const s=ghState();
+ let res;
+ try{
+   res=await fetch('https://api.github.com/repos/'+s.repo+path,{...options,cache:'no-store',headers:{
+     Accept:'application/vnd.github+json',Authorization:'Bearer '+s.token,'X-GitHub-Api-Version':'2022-11-28',
+     ...(options.body?{'Content-Type':'application/json'}:{})}});
+ }catch{throw new GhError('offline')}
+ if(res.status===401)throw new GhError('auth');
+ return res;
+}
+async function checkRepo(){
+ const res=await api('');
+ if(res.status===403||res.status===404)throw new GhError('missing');
+ if(!res.ok)throw new GhError('server');
+ const repo=await res.json();
+ if(repo.private!==true)throw new GhError('public');
+}
+async function fetchRemote(){
+ const res=await api('/contents/'+gh.file);
+ if(res.status===404)return {sha:null,groups:{}};
+ if(res.status===403)throw new GhError('missing');
+ if(!res.ok)throw new GhError('server');
+ const body=await res.json();
+ const data=JSON.parse(decodeURIComponent(escape(atob(body.content.replace(/\s/g,'')))));
+ return {sha:body.sha,groups:data.groups||{}};
+}
+async function syncNow(){
+ if(!connected())return;
+ if(gh.busy){gh.again=true;return}
+ gh.busy=true;clearTimeout(gh.timer);
+ try{
+   if(!gh.checked){await checkRepo();gh.checked=true}
+   for(let attempt=0;attempt<4;attempt++){
+     const remote=await fetchRemote(),base=ghState().base||{},merged={},conflicts=[];
+     let push=false;
+     for(const id of groups.map(slug)){
+       const mine=localValue(id),theirs=validValue(remote.groups[id])?{count:remote.groups[id].count,goal:remote.groups[id].goal}:null,last=base[id]||null;
+       let pick=null;
+       if(!theirs)pick=mine;
+       else if(!mine||same(mine,theirs)||same(mine,last))pick=theirs;
+       else if(same(theirs,last))pick=mine;
+       else conflicts.push({id,mine,theirs});
+       if(!pick)continue;
+       merged[id]=pick;
+       if(!same(pick,theirs))push=true;
+       if(pick===theirs&&!same(mine,theirs))applyRemote(id,theirs);
+     }
+     gh.conflicts=conflicts;showConflicts();
+     if(conflicts.length){syncText('Saved on this laptop · choose which counts to keep under GitHub backup');return}
+     if(push){
+       const text=JSON.stringify({version:1,updated:new Date().toISOString(),groups:merged},null,1);
+       const res=await api('/contents/'+gh.file,{method:'PUT',body:JSON.stringify({
+         message:'Save gear jar progress',content:btoa(unescape(encodeURIComponent(text))),...(remote.sha?{sha:remote.sha}:{})})});
+       // 409/422: the file changed on GitHub since we read it, so read and merge again.
+       if(res.status===409||res.status===422)continue;
+       if(res.status===403||res.status===404)throw new GhError('missing');
+       if(!res.ok)throw new GhError('server');
+     }
+     const state=ghState();state.base=merged;ghStore(state);
+     syncText('Saved to GitHub · '+clock());
+     return;
+   }
+   throw new GhError('server');
+ }catch(error){
+   const kind=error instanceof GhError?error.kind:'server';
+   if(kind==='auth'){gh.checked=false;syncText('GitHub didn’t accept the token. Progress is saved on this laptop. Reconnect under GitHub backup.')}
+   else if(kind==='missing'){gh.checked=false;syncText('Can’t reach '+ghState().repo+'. Check the repo name and that the token includes it. Progress is saved on this laptop.')}
+   else if(kind==='public'){gh.checked=false;syncText(ghState().repo+' is public, so nothing was saved there. Make it private, then reconnect.')}
+   else{syncText('Saved on this laptop · waiting to sync');gh.timer=setTimeout(syncNow,30000)}
+ }finally{
+   gh.busy=false;
+   if(gh.again){gh.again=false;syncNow()}
+ }
+}
+function syncSoon(){if(!connected())return;syncText('Saved on this laptop · syncing…');clearTimeout(gh.timer);gh.timer=setTimeout(syncNow,1500)}
+function showConflicts(){
+ const box=el('ghConflicts');box.replaceChildren();
+ if(gh.conflicts.length)el('backup').open=true;
+ for(const {id,mine,theirs} of gh.conflicts){
+   const row=document.createElement('p');
+   row.textContent=groupName(id)+': this laptop has '+mine.count+' / '+mine.goal+', GitHub has '+theirs.count+' / '+theirs.goal+'. ';
+   const keepMine=document.createElement('button'),keepTheirs=document.createElement('button');
+   keepMine.type=keepTheirs.type='button';
+   keepMine.textContent='Keep this laptop’s';keepTheirs.textContent='Keep GitHub’s';
+   keepMine.onclick=()=>resolve(id,mine,theirs,false);
+   keepTheirs.onclick=()=>resolve(id,mine,theirs,true);
+   row.append(keepMine,' ',keepTheirs);box.append(row);
+ }
+}
+function resolve(id,mine,theirs,useGitHub){
+ const state=ghState();state.base={...state.base,[id]:theirs};ghStore(state);
+ if(useGitHub)applyRemote(id,theirs);
+ gh.conflicts=gh.conflicts.filter(c=>c.id!==id);showConflicts();
+ if(!gh.conflicts.length)syncNow();
+}
+function ghUi(){
+ const s=ghState(),on=connected();
+ el('ghRepo').value=s.repo||'knutsonblake2-dotcom/gear-jar-progress';
+ el('ghToken').placeholder=on?'Saved on this laptop':'Paste token';
+ el('ghToken').required=!on;
+ el('ghConnect').textContent=on?'Update':'Connect';
+ el('ghDisconnect').hidden=!on;
+ el('ghSummary').textContent=on?'GitHub backup · on':'GitHub backup · off';
+ if(!on)syncText('Not backed up to GitHub');
+}
+el('ghForm').onsubmit=event=>{
+ event.preventDefault();
+ const repo=el('ghRepo').value.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\.git$/,'').replace(/\/+$/,'');
+ if(!/^[\w.-]+\/[\w.-]+$/.test(repo)){syncText('Enter the repo as owner/name.');return}
+ const state=ghState(),token=el('ghToken').value.trim()||state.token;
+ if(!token)return;
+ if(state.repo!==repo)delete state.base;
+ state.repo=repo;state.token=token;ghStore(state);
+ el('ghToken').value='';gh.checked=false;ghUi();syncText('Connecting to GitHub…');syncNow();
+};
+el('ghDisconnect').onclick=()=>{
+ const state=ghState();delete state.token;delete state.base;ghStore(state);
+ clearTimeout(gh.timer);gh.conflicts=[];showConflicts();ghUi();
+};
+const persistHere=persist;
+persist=function(){persistHere();syncSoon()};
+addEventListener('online',syncNow);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&!gh.busy)syncNow()});
+ghUi();syncNow();
 </script></html>
